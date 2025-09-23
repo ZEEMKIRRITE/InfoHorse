@@ -1,0 +1,55 @@
+* {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+header {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: auto;
+    background-color: grey;
+}
+.top_header {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: auto;
+}
+main {
+    display: flex;
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+}
+footer {
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    background-color: grey;
+}
+.container {
+    flex-direction: row;
+}
+.recs {
+    width: auto;
+}
+.rec_1 {
+    border-radius: 10px;
+    margin: 20px;
+    background-color: gray;
+    display: flex;
+}
+.rec_2 {
+    border-radius: 10px;
+    margin: 20px;
+    background-color: gray;
+    display: flex;
+}
+.products_img {
+    display: flex;
+    flex-direction: column;
+}
+.logo {
+    width: 192px;
+    height: 96px;
+}
